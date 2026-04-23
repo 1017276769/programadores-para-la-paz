@@ -1,0 +1,6 @@
+para mi, el uso responsable de la información en internet esta muy conectado con la participación ciudadana y con la forma en que organizamos nuestro trabajo técnico usando herramientas como Git.
+Cuando buscamos, compartimos o usamos información en internet, estamos influyendo en otra personas. si no verificamos lo que encontramos o si copiamos sin dar crédito, podemos generar confusión o incluso afectar a otros.
+En la participación ciudadana pasa algo parecido: para opinar, proponer soluciones o tomar decisiones, necesitamos información confiable.
+No se trata solo de tener acceso a internet, sino de usarlo para informarnos y aportar de manera positiva.
+Además, en el trabajo técnico, Git nos ayuda a ser más ordenados, trabajar en equipo y dejar un registro claro de los cambios.
+Al final, tanto en internet como en el trabajo, todo se resume en actuar con responsabilidad, respeto y compromiso.
